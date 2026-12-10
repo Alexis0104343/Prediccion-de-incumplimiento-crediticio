@@ -9,13 +9,15 @@ un 6.7% de impago.
 | Utilizacion de credito                                                                          |
 | :---------------------------------------------------------------------------------------------: |
 | ![Grafica2](reports/utilizacion_credito.png)                                                    |
-| El analisis estadistico muestra que la utilizacion de credito entre las personas que cayeron en |
-| incumplimiento es mayor en mediana que los que no lo hicieron.                                  |
+
+El analisis estadistico muestra que la utilizacion de credito entre las personas que cayeron en 
+incumplimiento es mayor en mediana que los que no lo hicieron.                                 
 
 | ECDF Edad                                                                                    |
 | :------------------------------------------------------------------------------------------: |
 | ![Grafica](reports/ECDF_age.png)                                                             |
-| Ademas ,si una persona ha caido en incumplimiento es mas probable que sea una persona joven. |
+
+ Ademas ,si una persona ha caido en incumplimiento es mas probable que sea una persona joven. 
 
 ## Conjunto de datos:
 
@@ -34,7 +36,7 @@ las ganancias del banco, es asi que la metrica objetivo es roc-auc.
 
 | XGBoost |LogisticRegression |
 | :---: | :---: |
-| ![Matriz de Confusion XGBoost](reports/matriz_confusion_xgb.png) | ![Matriz de ConfucionLinearRegression](reports/matriz_confusion_linreg.png) |
+| ![Matriz de Confusion XGBoost](reports/matriz_confusion_xgb.png) | ![Matriz de Confucion LogisticRegression](reports/matriz_confusion_reglog.png) |
 
 ## Evaluacion de Modelos
 
